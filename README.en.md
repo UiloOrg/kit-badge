@@ -6,7 +6,6 @@ Status and category label with an optional dot.
 
 - Category：Basic
 - Since：0.1.0
-- Docs：[badge](../../../docs/en/components/badge.md)
 
 ## Install
 
@@ -52,16 +51,16 @@ import { UBadge } from '@uilo/kit-badge';
 
 ### Props
 
-| Prop       | Type           | Default     | Description             |
-| ---------- | -------------- | ----------- | ----------------------- |
-| `variant?` | `BadgeVariant` | `'neutral'` | Semantic type.          |
-| `dot?`     | `boolean`      | `false`     | Show only a status dot. |
-| `label?`   | `string`       | `—`         | Text content.           |
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `variant?` | `BadgeVariant` | `'neutral'` | Semantic type. |
+| `dot?` | `boolean` | `false` | Show only a status dot. |
+| `label?` | `string` | `—` | Text content. |
 
 ### Slots
 
-| Slot      | Description     |
-| --------- | --------------- |
+| Slot | Description |
+| --- | --- |
 | `default` | Custom content. |
 
 ## Examples
