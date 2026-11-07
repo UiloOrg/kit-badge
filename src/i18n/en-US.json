@@ -1,0 +1,9 @@
+{
+  "meta.title": "Badge",
+  "meta.description": "Status and category label with an optional dot.",
+  "props.variant": "Semantic type.",
+  "props.dot": "Show only a status dot.",
+  "props.label": "Text content.",
+  "slots.default": "Custom content.",
+  "examples.BasicDemo": "Basic usage"
+}
