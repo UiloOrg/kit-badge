@@ -33,7 +33,7 @@ defineSlots<Slots>();
   border-radius: var(--uilo-radius-full);
   font-family: var(--uilo-font-sans);
   font-size: var(--uilo-font-size-12);
-  line-height: 1;
+  line-height: var(--uilo-line-height-none);
   white-space: nowrap;
 }
 
