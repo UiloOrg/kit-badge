@@ -34,7 +34,7 @@ const customStyle = computed(() =>
     class="u-badge"
     :class="[`u-badge--${variant}`, { 'u-badge--dot': dot }]"
     :style="customStyle"
-    :aria-label="dot ? label || undefined : undefined"
+    v-bind="dot && label ? { 'aria-label': label } : {}"
   >
     <span v-if="dot" class="u-badge__dot" aria-hidden="true" />
     <template v-else-if="displayValue">{{ displayValue }}</template>
