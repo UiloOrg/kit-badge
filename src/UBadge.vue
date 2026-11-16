@@ -1,22 +1,43 @@
 <script setup lang="ts">
+import { computed } from 'vue';
+
 import type { Props, Slots } from './badge.types';
 
-withDefaults(defineProps<Props>(), {
+const props = withDefaults(defineProps<Props>(), {
   variant: 'neutral',
   dot: false,
   label: '',
+  max: 99,
+  showZero: false,
+  hidden: false,
 });
 
 defineSlots<Slots>();
+
+const displayValue = computed(() => {
+  if (props.dot || props.value === undefined) return '';
+  if (props.value === 0 && !props.showZero) return '';
+  if (typeof props.value === 'number' && props.value > props.max) return `${props.max}+`;
+  return String(props.value);
+});
+
+const customStyle = computed(() =>
+  props.color
+    ? { backgroundColor: props.color, color: 'var(--uilo-color-text-inverse)' }
+    : undefined,
+);
 </script>
 
 <template>
   <span
+    v-if="!hidden"
     class="u-badge"
     :class="[`u-badge--${variant}`, { 'u-badge--dot': dot }]"
+    :style="customStyle"
     :aria-label="dot ? label || undefined : undefined"
   >
     <span v-if="dot" class="u-badge__dot" aria-hidden="true" />
+    <template v-else-if="displayValue">{{ displayValue }}</template>
     <template v-else
       ><slot>{{ label }}</slot></template
     >

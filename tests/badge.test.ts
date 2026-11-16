@@ -15,4 +15,20 @@ describe('UBadge', () => {
     expect(wrapper.classes()).toContain('u-badge--dot');
     expect(wrapper.attributes('aria-label')).toBe('运行中');
   });
+
+  it('数字值支持上限、0 与隐藏', () => {
+    expect(mount(UBadge, { props: { value: 120 } }).text()).toBe('99+');
+    expect(mount(UBadge, { props: { value: 0 } }).text()).toBe('');
+    expect(mount(UBadge, { props: { value: 0, showZero: true } }).text()).toBe('0');
+    expect(
+      mount(UBadge, { props: { value: 5, hidden: true } })
+        .find('.u-badge')
+        .exists(),
+    ).toBe(false);
+  });
+
+  it('自定义背景色', () => {
+    const wrapper = mount(UBadge, { props: { value: 3, color: '#6366f1' } });
+    expect(wrapper.attributes('style')).toContain('background-color');
+  });
 });

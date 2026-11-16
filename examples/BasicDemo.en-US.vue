@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { UBadge } from '../src';
+import { UBadge } from '@uilo/kit-badge';
 </script>
 
 <template>
