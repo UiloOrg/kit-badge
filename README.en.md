@@ -51,11 +51,16 @@ import { UBadge } from '@uilo/kit-badge';
 
 ### Props
 
-| Prop       | Type           | Default     | Description             |
-| ---------- | -------------- | ----------- | ----------------------- |
-| `variant?` | `BadgeVariant` | `'neutral'` | Semantic type.          |
-| `dot?`     | `boolean`      | `false`     | Show only a status dot. |
-| `label?`   | `string`       | `—`         | Text content.           |
+| Prop        | Type           | Default     | Description                                           |
+| ----------- | -------------- | ----------- | ----------------------------------------------------- |
+| `variant?`  | `BadgeVariant` | `'neutral'` | Semantic type.                                        |
+| `dot?`      | `boolean`      | `false`     | Show only a status dot.                               |
+| `label?`    | `string`       | `—`         | Text content.                                         |
+| `value?`    | `number        | string`     | `—`                                                   | Numeric or short value; takes precedence over label. |
+| `max?`      | `number`       | `99`        | Maximum number before showing `${max}+`.              |
+| `showZero?` | `boolean`      | `false`     | Whether to show a zero value.                         |
+| `hidden?`   | `boolean`      | `false`     | Whether to hide the badge.                            |
+| `color?`    | `string`       | `—`         | Custom background color; text uses the inverse color. |
 
 ### Slots
 
@@ -66,3 +71,5 @@ import { UBadge } from '@uilo/kit-badge';
 ## Examples
 
 - `BasicDemo.en-US.vue`: Basic usage
+- `FeaturesDemo.en-US.vue`: Max and visibility
+- `NumbersDemo.en-US.vue`: NumbersDemo

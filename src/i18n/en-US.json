@@ -5,5 +5,7 @@
   "props.dot": "Show only a status dot.",
   "props.label": "Text content.",
   "slots.default": "Custom content.",
-  "examples.BasicDemo": "Basic usage"
+  "examples.BasicDemo": "Basic usage",
+  "examples.FeaturesDemo": "Count and visibility",
+  "examples.NumbersDemo": "Counts and colors"
 }
