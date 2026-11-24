@@ -1,22 +1,19 @@
 # UBadge Badge
 
-> Auto-generated. Edit TSDoc in `src/*.types.ts` or `src/meta.ts`, then run `pnpm docs:gen`.
+[简体中文](https://github.com/UiloOrg/kit-badge/blob/main/README.md) | English
+
+> Auto-generated. Edit TSDoc in `src/*.types.ts` (or the component `<script>` block) or `src/meta.ts`, then run `pnpm docs:gen`.
 
 Status and category label with an optional dot.
 
 - Category：Basic
 - Since：0.1.0
+- Repository：[UiloOrg/kit-badge](https://github.com/UiloOrg/kit-badge)
 
 ## Install
 
 ```bash
 pnpm add @uilo/kit-badge
-```
-
-Import styles：
-
-```ts
-import '@uilo/kit-badge/style.css';
 ```
 
 ## Usage
@@ -28,12 +25,30 @@ import { UBadge } from '@uilo/kit-badge';
 
 <template>
   <div class="example-row">
-    <UBadge label="Default" />
-    <UBadge variant="info" label="Beta" />
-    <UBadge variant="success" label="Published" />
-    <UBadge variant="warning" label="In review" />
-    <UBadge variant="danger" label="Failed" />
-    <UBadge variant="success" dot label="Running" />
+    <section class="demo-item">
+      <h3 class="demo-item__title">Basic badge</h3>
+      <UBadge label="Default" />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Beta state</h3>
+      <UBadge variant="info" label="Beta" />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Success state</h3>
+      <UBadge variant="success" label="Published" />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">In review</h3>
+      <UBadge variant="warning" label="In review" />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Danger state</h3>
+      <UBadge variant="danger" label="Failed" />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Running state</h3>
+      <UBadge variant="success" dot label="Running" />
+    </section>
   </div>
 </template>
 
@@ -44,32 +59,57 @@ import { UBadge } from '@uilo/kit-badge';
   align-items: center;
   gap: var(--uilo-space-2);
 }
+
+.demo-item {
+  display: grid;
+  justify-items: start;
+  flex: 1 1 100%;
+  gap: var(--uilo-space-2);
+  min-width: 0;
+}
+
+.demo-item__title {
+  margin: 0;
+  color: var(--uilo-color-text-secondary);
+  font-size: var(--uilo-font-size-13);
+  font-weight: var(--uilo-font-weight-medium);
+}
 </style>
 ```
+
+## Examples
+
+- `BasicDemo.en-US.vue`: Basic usage
+- `FeaturesDemo.en-US.vue`: Count and visibility
+- `NumbersDemo.en-US.vue`: Counts and colors
 
 ## API
 
 ### Props
 
-| Prop        | Type           | Default     | Description                                           |
-| ----------- | -------------- | ----------- | ----------------------------------------------------- |
-| `variant?`  | `BadgeVariant` | `'neutral'` | Semantic type.                                        |
-| `dot?`      | `boolean`      | `false`     | Show only a status dot.                               |
-| `label?`    | `string`       | `—`         | Text content.                                         |
-| `value?`    | `number        | string`     | `—`                                                   | Numeric or short value; takes precedence over label. |
-| `max?`      | `number`       | `99`        | Maximum number before showing `${max}+`.              |
-| `showZero?` | `boolean`      | `false`     | Whether to show a zero value.                         |
-| `hidden?`   | `boolean`      | `false`     | Whether to hide the badge.                            |
-| `color?`    | `string`       | `—`         | Custom background color; text uses the inverse color. |
+| Prop        | Type               | Default     | Description                                           |
+| ----------- | ------------------ | ----------- | ----------------------------------------------------- |
+| `variant?`  | `BadgeVariant`     | `'neutral'` | Semantic type.                                        |
+| `dot?`      | `boolean`          | `false`     | Show only a status dot.                               |
+| `label?`    | `string`           | `—`         | Text content.                                         |
+| `value?`    | `number \| string` | `—`         | Numeric or short value; takes precedence over label.  |
+| `max?`      | `number`           | `99`        | Maximum number before showing `${max}+`.              |
+| `showZero?` | `boolean`          | `false`     | Whether to show a zero value.                         |
+| `hidden?`   | `boolean`          | `false`     | Whether to hide the badge.                            |
+| `color?`    | `string`           | `—`         | Custom background color; text uses the inverse color. |
 
 ### Slots
 
-| Slot      | Description     |
-| --------- | --------------- |
-| `default` | Custom content. |
+| Slot      | Payload | Description     |
+| --------- | ------- | --------------- |
+| `default` | —       | Custom content. |
 
-## Examples
+### Type definitions
 
-- `BasicDemo.en-US.vue`: Basic usage
-- `FeaturesDemo.en-US.vue`: Max and visibility
-- `NumbersDemo.en-US.vue`: NumbersDemo
+#### `BadgeVariant`
+
+徽标语义。
+
+```ts
+'neutral' | 'info' | 'success' | 'warning' | 'danger';
+```
