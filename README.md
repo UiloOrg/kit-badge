@@ -1,22 +1,22 @@
-# UBadge 徽标
+# UBadge Badge
 
-简体中文 | [English](https://github.com/UiloOrg/kit-badge/blob/main/README.en.md)
+English | [简体中文](https://github.com/UiloOrg/kit-badge/blob/main/README.zh-CN.md)
 
-> 自动生成，请修改 `src/*.types.ts`（或组件 `<script>` 块）的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
+> Auto-generated. Edit TSDoc in `src/*.types.ts` (or the component `<script>` block) or `src/meta.ts`, then run `pnpm docs:gen`.
 
-状态与分类标签，支持圆点模式。
+Status and category label with an optional dot.
 
-- 分类：基础
-- 起始版本：0.1.0
-- 仓库：[UiloOrg/kit-badge](https://github.com/UiloOrg/kit-badge)
+- Category：Basic
+- Since：0.1.0
+- Repository：[UiloOrg/kit-badge](https://github.com/UiloOrg/kit-badge)
 
-## 安装
+## Install
 
 ```bash
 pnpm add @uilo/kit-badge
 ```
 
-## 使用
+## Usage
 
 ```vue
 <script setup lang="ts">
@@ -26,28 +26,28 @@ import { UBadge } from '@uilo/kit-badge';
 <template>
   <div class="example-row">
     <section class="demo-item">
-      <h3 class="demo-item__title">基础徽标</h3>
-      <UBadge label="默认" />
+      <h3 class="demo-item__title">Basic badge</h3>
+      <UBadge label="Default" />
     </section>
     <section class="demo-item">
-      <h3 class="demo-item__title">内测状态</h3>
-      <UBadge variant="info" label="内测" />
+      <h3 class="demo-item__title">Beta state</h3>
+      <UBadge variant="info" label="Beta" />
     </section>
     <section class="demo-item">
-      <h3 class="demo-item__title">成功状态</h3>
-      <UBadge variant="success" label="已发布" />
+      <h3 class="demo-item__title">Success state</h3>
+      <UBadge variant="success" label="Published" />
     </section>
     <section class="demo-item">
-      <h3 class="demo-item__title">进行中状态</h3>
-      <UBadge variant="warning" label="审核中" />
+      <h3 class="demo-item__title">In review</h3>
+      <UBadge variant="warning" label="In review" />
     </section>
     <section class="demo-item">
-      <h3 class="demo-item__title">危险状态</h3>
-      <UBadge variant="danger" label="失败" />
+      <h3 class="demo-item__title">Danger state</h3>
+      <UBadge variant="danger" label="Failed" />
     </section>
     <section class="demo-item">
-      <h3 class="demo-item__title">运行状态</h3>
-      <UBadge variant="success" dot label="运行中" />
+      <h3 class="demo-item__title">Running state</h3>
+      <UBadge variant="success" dot label="Running" />
     </section>
   </div>
 </template>
@@ -77,34 +77,34 @@ import { UBadge } from '@uilo/kit-badge';
 </style>
 ```
 
-## 示例
+## Examples
 
-- `BasicDemo.vue`：基础用法
-- `FeaturesDemo.vue`：数值与显隐
-- `NumbersDemo.vue`：数值与颜色
+- `BasicDemo.en-US.vue`: Basic usage
+- `FeaturesDemo.en-US.vue`: Count and visibility
+- `NumbersDemo.en-US.vue`: Counts and colors
 
 ## API
 
-### 属性
+### Props
 
-| 属性        | 类型               | 默认值      | 说明                               |
-| ----------- | ------------------ | ----------- | ---------------------------------- |
-| `variant?`  | `BadgeVariant`     | `'neutral'` | 语义类型。                         |
-| `dot?`      | `boolean`          | `false`     | 只显示状态圆点。                   |
-| `label?`    | `string`           | `—`         | 文本内容。                         |
-| `value?`    | `number \| string` | `—`         | 数值或短文本；设置后优先于 label。 |
-| `max?`      | `number`           | `99`        | 数字上限，超出显示 `${max}+`。     |
-| `showZero?` | `boolean`          | `false`     | value 为 0 时是否显示。            |
-| `hidden?`   | `boolean`          | `false`     | 是否隐藏。                         |
-| `color?`    | `string`           | `—`         | 自定义背景色；文字使用反色。       |
+| Prop        | Type               | Default     | Description                                           |
+| ----------- | ------------------ | ----------- | ----------------------------------------------------- |
+| `variant?`  | `BadgeVariant`     | `'neutral'` | Semantic type.                                        |
+| `dot?`      | `boolean`          | `false`     | Show only a status dot.                               |
+| `label?`    | `string`           | `—`         | Text content.                                         |
+| `value?`    | `number \| string` | `—`         | Numeric or short value; takes precedence over label.  |
+| `max?`      | `number`           | `99`        | Maximum number before showing `${max}+`.              |
+| `showZero?` | `boolean`          | `false`     | Whether to show a zero value.                         |
+| `hidden?`   | `boolean`          | `false`     | Whether to hide the badge.                            |
+| `color?`    | `string`           | `—`         | Custom background color; text uses the inverse color. |
 
-### 插槽
+### Slots
 
-| 插槽      | 参数 | 说明         |
-| --------- | ---- | ------------ |
-| `default` | —    | 自定义内容。 |
+| Slot      | Payload | Description     |
+| --------- | ------- | --------------- |
+| `default` | —       | Custom content. |
 
-### 类型定义
+### Type definitions
 
 #### `BadgeVariant`
 
