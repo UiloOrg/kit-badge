@@ -1,4 +1,6 @@
 {
+  "meta.title": "徽标",
+  "meta.description": "状态与分类标签，支持圆点模式。",
   "examples.FeaturesDemo": "数值与显隐",
   "examples.NumbersDemo": "数值与颜色"
 }
