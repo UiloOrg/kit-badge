@@ -9,6 +9,7 @@
 - 分类：基础
 - 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-badge](https://github.com/UiloOrg/kit-badge)
+- 文档：[uilo.dev/zh-CN/components/badge](https://uilo.dev/zh-CN/components/badge)
 
 ## 安装
 
@@ -17,6 +18,14 @@ pnpm add @uilo/kit-badge
 ```
 
 ## 使用
+
+```ts
+import { UBadge } from '@uilo/kit-badge';
+```
+
+## 示例
+
+### 基础用法
 
 ```vue
 <script setup lang="ts">
@@ -77,11 +86,106 @@ import { UBadge } from '@uilo/kit-badge';
 </style>
 ```
 
-## 示例
+### 数值与显隐
 
-- `BasicDemo.vue`：基础用法
-- `FeaturesDemo.vue`：数值与显隐
-- `NumbersDemo.vue`：数值与颜色
+```vue
+<script setup lang="ts">
+import { UBadge } from '@uilo/kit-badge';
+</script>
+
+<template>
+  <div class="badge-features">
+    <section class="demo-item">
+      <h3 class="demo-item__title">数值徽标</h3>
+      <UBadge :value="120" :max="99" />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">显隐控制</h3>
+      <UBadge label="可见" :hidden="false" />
+    </section>
+  </div>
+</template>
+
+<style scoped>
+.badge-features {
+  display: flex;
+  align-items: center;
+  gap: var(--uilo-space-4);
+}
+
+.demo-item {
+  display: grid;
+  justify-items: start;
+  flex: 1 1 100%;
+  gap: var(--uilo-space-2);
+  min-width: 0;
+}
+
+.demo-item__title {
+  margin: 0;
+  color: var(--uilo-color-text-secondary);
+  font-size: var(--uilo-font-size-13);
+  font-weight: var(--uilo-font-weight-medium);
+}
+</style>
+```
+
+### 数值与颜色
+
+```vue
+<script setup lang="ts">
+import { UBadge } from '@uilo/kit-badge';
+</script>
+
+<template>
+  <div class="example-row">
+    <section class="demo-item">
+      <h3 class="demo-item__title">小数值</h3>
+      <UBadge :value="8" />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">大数值</h3>
+      <UBadge :value="120" />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">零值</h3>
+      <UBadge :value="0" show-zero />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">自定义颜色</h3>
+      <UBadge :value="3" color="var(--uilo-color-action-primary)" />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">点状徽标</h3>
+      <UBadge dot variant="success" label="运行中" />
+    </section>
+  </div>
+</template>
+
+<style scoped>
+.example-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--uilo-space-2);
+}
+
+.demo-item {
+  display: grid;
+  justify-items: start;
+  flex: 1 1 100%;
+  gap: var(--uilo-space-2);
+  min-width: 0;
+}
+
+.demo-item__title {
+  margin: 0;
+  color: var(--uilo-color-text-secondary);
+  font-size: var(--uilo-font-size-13);
+  font-weight: var(--uilo-font-weight-medium);
+}
+</style>
+```
 
 ## API
 

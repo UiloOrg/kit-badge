@@ -1,5 +1,8 @@
 <script lang="ts">
-/** 徽标语义。 */
+/**
+ * 徽标语义。
+ * @en Badge semantic.
+ */
 export type BadgeVariant = 'neutral' | 'info' | 'success' | 'warning' | 'danger';
 
 /** 徽标属性。 */

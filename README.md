@@ -9,6 +9,7 @@ Status and category label with an optional dot.
 - Category：Basic
 - Since：0.1.0
 - Repository：[UiloOrg/kit-badge](https://github.com/UiloOrg/kit-badge)
+- Documentation：[uilo.dev/components/badge](https://uilo.dev/components/badge)
 
 ## Install
 
@@ -17,6 +18,14 @@ pnpm add @uilo/kit-badge
 ```
 
 ## Usage
+
+```ts
+import { UBadge } from '@uilo/kit-badge';
+```
+
+## Examples
+
+### Basic usage
 
 ```vue
 <script setup lang="ts">
@@ -77,11 +86,106 @@ import { UBadge } from '@uilo/kit-badge';
 </style>
 ```
 
-## Examples
+### Count and visibility
 
-- `BasicDemo.en-US.vue`: Basic usage
-- `FeaturesDemo.en-US.vue`: Count and visibility
-- `NumbersDemo.en-US.vue`: Counts and colors
+```vue
+<script setup lang="ts">
+import { UBadge } from '@uilo/kit-badge';
+</script>
+
+<template>
+  <div class="badge-features">
+    <section class="demo-item">
+      <h3 class="demo-item__title">Value 120</h3>
+      <UBadge :value="120" :max="99" />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Visibility control</h3>
+      <UBadge label="Visible" :hidden="false" />
+    </section>
+  </div>
+</template>
+
+<style scoped>
+.badge-features {
+  display: flex;
+  align-items: center;
+  gap: var(--uilo-space-4);
+}
+
+.demo-item {
+  display: grid;
+  justify-items: start;
+  flex: 1 1 100%;
+  gap: var(--uilo-space-2);
+  min-width: 0;
+}
+
+.demo-item__title {
+  margin: 0;
+  color: var(--uilo-color-text-secondary);
+  font-size: var(--uilo-font-size-13);
+  font-weight: var(--uilo-font-weight-medium);
+}
+</style>
+```
+
+### Counts and colors
+
+```vue
+<script setup lang="ts">
+import { UBadge } from '@uilo/kit-badge';
+</script>
+
+<template>
+  <div class="example-row">
+    <section class="demo-item">
+      <h3 class="demo-item__title">Value 8</h3>
+      <UBadge :value="8" />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Value 120</h3>
+      <UBadge :value="120" />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Zero value</h3>
+      <UBadge :value="0" show-zero />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Custom color</h3>
+      <UBadge :value="3" color="var(--uilo-color-action-primary)" />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Dot badge</h3>
+      <UBadge dot variant="success" label="Running" />
+    </section>
+  </div>
+</template>
+
+<style scoped>
+.example-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--uilo-space-2);
+}
+
+.demo-item {
+  display: grid;
+  justify-items: start;
+  flex: 1 1 100%;
+  gap: var(--uilo-space-2);
+  min-width: 0;
+}
+
+.demo-item__title {
+  margin: 0;
+  color: var(--uilo-color-text-secondary);
+  font-size: var(--uilo-font-size-13);
+  font-weight: var(--uilo-font-weight-medium);
+}
+</style>
+```
 
 ## API
 
@@ -108,7 +212,7 @@ import { UBadge } from '@uilo/kit-badge';
 
 #### `BadgeVariant`
 
-徽标语义。
+Badge semantic.
 
 ```ts
 'neutral' | 'info' | 'success' | 'warning' | 'danger';
