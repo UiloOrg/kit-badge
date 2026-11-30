@@ -20,3 +20,6 @@ docs/.vitepress/dist/
 
 # 本地状态
 .kilo/
+
+# 本机规则（不提交）
+/AGENTS.local.md
