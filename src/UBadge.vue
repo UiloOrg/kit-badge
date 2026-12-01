@@ -47,6 +47,11 @@ export interface Props {
    * @en Custom background color; text uses the inverse color.
    */
   color?: string;
+  /**
+   * 原生悬停提示文本。
+   * @en Native hover title.
+   */
+  title?: string;
 }
 
 /** 徽标插槽。 */
@@ -66,6 +71,7 @@ const props = withDefaults(defineProps<Props>(), {
   max: 99,
   showZero: false,
   hidden: false,
+  title: '',
 });
 
 defineSlots<Slots>();
@@ -90,7 +96,11 @@ const customStyle = computed(() =>
     class="u-badge"
     :class="[`u-badge--${variant}`, { 'u-badge--dot': dot }]"
     :style="customStyle"
-    v-bind="dot && label ? { 'aria-label': label } : {}"
+    :title="title || undefined"
+    v-bind="{
+      ...(dot && label ? { 'aria-label': label } : {}),
+      ...(dot && !label ? { 'aria-hidden': 'true' } : {}),
+    }"
   >
     <span v-if="dot" class="u-badge__dot" aria-hidden="true" />
     <template v-else-if="displayValue">{{ displayValue }}</template>

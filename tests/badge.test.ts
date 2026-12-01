@@ -16,6 +16,17 @@ describe('UBadge', () => {
     expect(wrapper.attributes('aria-label')).toBe('运行中');
   });
 
+  it('无文本圆点按装饰性内容处理', () => {
+    const wrapper = mount(UBadge, { props: { dot: true } });
+    expect(wrapper.attributes('aria-hidden')).toBe('true');
+    expect(wrapper.attributes('aria-label')).toBeUndefined();
+  });
+
+  it('支持原生 title', () => {
+    const wrapper = mount(UBadge, { props: { value: 8, title: '8 条未读消息' } });
+    expect(wrapper.attributes('title')).toBe('8 条未读消息');
+  });
+
   it('数字值支持上限、0 与隐藏', () => {
     expect(mount(UBadge, { props: { value: 120 } }).text()).toBe('99+');
     expect(mount(UBadge, { props: { value: 0 } }).text()).toBe('');

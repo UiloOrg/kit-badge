@@ -12,6 +12,14 @@ import { UBadge } from '@uilo/kit-badge';
       <h3 class="demo-item__title">Visibility control</h3>
       <UBadge label="Visible" :hidden="false" />
     </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Hover title</h3>
+      <UBadge :value="8" title="8 unread messages" />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Decorative dot</h3>
+      <UBadge variant="danger" dot />
+    </section>
   </div>
 </template>
 

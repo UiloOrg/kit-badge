@@ -4,8 +4,14 @@
   "props.variant": "Semantic type.",
   "props.dot": "Show only a status dot.",
   "props.label": "Text content.",
+  "props.value": "Numeric or short value; takes precedence over label.",
+  "props.max": "Maximum number before showing `${max}+`.",
+  "props.showZero": "Whether to show a zero value.",
+  "props.hidden": "Whether to hide the badge.",
+  "props.color": "Custom background color; text uses the inverse color.",
+  "props.title": "Native hover title.",
   "slots.default": "Custom content.",
   "examples.BasicDemo": "Basic usage",
-  "examples.FeaturesDemo": "Count and visibility",
+  "examples.FeaturesDemo": "Count, visibility and title",
   "examples.NumbersDemo": "Counts and colors"
 }

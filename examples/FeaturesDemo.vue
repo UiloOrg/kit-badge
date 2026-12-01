@@ -12,6 +12,14 @@ import { UBadge } from '@uilo/kit-badge';
       <h3 class="demo-item__title">显隐控制</h3>
       <UBadge label="可见" :hidden="false" />
     </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">悬停提示</h3>
+      <UBadge :value="8" title="8 条未读消息" />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">装饰圆点</h3>
+      <UBadge variant="danger" dot />
+    </section>
   </div>
 </template>
 
