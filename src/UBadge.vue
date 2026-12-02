@@ -180,6 +180,6 @@ const customStyle = computed(() =>
 }
 
 .u-badge--dot.u-badge--neutral {
-  color: var(--uilo-color-neutral-400);
+  color: var(--uilo-color-text-muted);
 }
 </style>
