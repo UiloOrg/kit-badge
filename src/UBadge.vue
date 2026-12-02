@@ -62,9 +62,10 @@ export interface Slots {
 </script>
 
 <script setup lang="ts">
+import { useComponentProps } from '@uilo/kit-config';
 import { computed } from 'vue';
 
-const props = withDefaults(defineProps<Props>(), {
+const rawProps = withDefaults(defineProps<Props>(), {
   variant: 'neutral',
   dot: false,
   label: '',
@@ -73,6 +74,7 @@ const props = withDefaults(defineProps<Props>(), {
   hidden: false,
   title: '',
 });
+const props = useComponentProps('UBadge', rawProps);
 
 defineSlots<Slots>();
 

@@ -203,13 +203,13 @@ import { UBadge } from '@uilo/kit-badge';
 | ----------- | ------------------ | ----------- | ---------------------------------- |
 | `variant?`  | `BadgeVariant`     | `'neutral'` | 语义类型。                         |
 | `dot?`      | `boolean`          | `false`     | 只显示状态圆点。                   |
-| `label?`    | `string`           | `—`         | 文本内容。                         |
+| `label?`    | `string`           | `''`        | 文本内容。                         |
 | `value?`    | `number \| string` | `—`         | 数值或短文本；设置后优先于 label。 |
 | `max?`      | `number`           | `99`        | 数字上限，超出显示 `${max}+`。     |
 | `showZero?` | `boolean`          | `false`     | value 为 0 时是否显示。            |
 | `hidden?`   | `boolean`          | `false`     | 是否隐藏。                         |
 | `color?`    | `string`           | `—`         | 自定义背景色；文字使用反色。       |
-| `title?`    | `string`           | `—`         | 原生悬停提示文本。                 |
+| `title?`    | `string`           | `''`        | 原生悬停提示文本。                 |
 
 ### 插槽
 
