@@ -117,7 +117,7 @@ const customStyle = computed(() =>
   display: inline-flex;
   align-items: center;
   gap: var(--uilo-space-1);
-  height: 20px;
+  height: var(--uilo-size-20);
   padding: 0 var(--uilo-space-2);
   border-radius: var(--uilo-radius-full);
   font-family: var(--uilo-font-sans);
@@ -152,15 +152,15 @@ const customStyle = computed(() =>
 }
 
 .u-badge--dot {
-  width: 8px;
-  height: 8px;
+  width: var(--uilo-size-8);
+  height: var(--uilo-size-8);
   padding: 0;
   background: transparent;
 }
 
 .u-badge__dot {
-  width: 8px;
-  height: 8px;
+  width: var(--uilo-size-8);
+  height: var(--uilo-size-8);
   border-radius: var(--uilo-radius-full);
   background: currentcolor;
 }
