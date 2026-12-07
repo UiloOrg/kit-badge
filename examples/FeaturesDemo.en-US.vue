@@ -25,15 +25,14 @@ import { UBadge } from '@uilo/kit-badge';
 
 <style scoped>
 .badge-features {
-  display: flex;
-  align-items: center;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(var(--uilo-size-160), 100%), 1fr));
   gap: var(--uilo-space-4);
 }
 
 .demo-item {
   display: grid;
   justify-items: start;
-  flex: 1 1 100%;
   gap: var(--uilo-space-2);
   min-width: 0;
 }
