@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
+    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+  </picture>
+</p>
+
 # UBadge Badge
 
 English | [简体中文](https://github.com/UiloOrg/kit-badge/blob/main/README.zh-CN.md)
@@ -116,15 +123,14 @@ import { UBadge } from '@uilo/kit-badge';
 
 <style scoped>
 .badge-features {
-  display: flex;
-  align-items: center;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(var(--uilo-size-160), 100%), 1fr));
   gap: var(--uilo-space-4);
 }
 
 .demo-item {
   display: grid;
   justify-items: start;
-  flex: 1 1 100%;
   gap: var(--uilo-space-2);
   min-width: 0;
 }
