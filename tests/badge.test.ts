@@ -1,7 +1,7 @@
 import { mount } from '@vue/test-utils';
 import { describe, expect, it } from 'vitest';
 
-import UBadge from '../src/UBadge.vue';
+import { UBadge } from '../src';
 
 describe('UBadge', () => {
   it('渲染文本与语义类名', () => {
