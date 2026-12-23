@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-badge/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改组件 `<script>` 块的 TSDoc、`src/i18n/*.json` 文案或 `package.json` 的 `uilo` 后运行 `pnpm docs:gen`。
-
 状态与分类标签，支持圆点模式。
 
 - 分类：基础
