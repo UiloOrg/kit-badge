@@ -12,7 +12,6 @@ English | [简体中文](https://github.com/UiloOrg/kit-badge/blob/main/README.z
 Status and category label with an optional dot.
 
 - Category: Basic
-- Since: 0.1.0
 - Repository: [UiloOrg/kit-badge](https://github.com/UiloOrg/kit-badge)
 - Documentation: [uiloorg.github.io/kit/components/badge](https://uiloorg.github.io/kit/components/badge)
 

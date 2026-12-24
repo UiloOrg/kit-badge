@@ -12,7 +12,6 @@
 状态与分类标签，支持圆点模式。
 
 - 分类：基础
-- 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-badge](https://github.com/UiloOrg/kit-badge)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/badge](https://uiloorg.github.io/kit/zh-CN/components/badge)
 
