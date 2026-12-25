@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-badge",
   "version": "1.0.0",
-  "description": "Uilo base-vue UBadge 组件",
+  "description": "Badge component for Uilo base-vue",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
