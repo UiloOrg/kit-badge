@@ -1,10 +1,13 @@
-## 0.2.0 (2026-12-09)
+## [1.0.1](https://github.com/UiloOrg/kit-badge/compare/v1.0.0...v1.0.1) (2026-12-28)
+
+## [1.0.0](https://github.com/UiloOrg/kit-badge/compare/cc86c8acfcd8fffa8c6ed6f6abfbd245a835674e...v1.0.0) (2026-12-25)
 
 ### 新功能
 
 * **badge:** add title and fix decorative dot accessibility ([b73e43d](https://github.com/UiloOrg/kit-badge/commit/b73e43d1b62a70abbb309f9e3d5bb201c8a2770e))
 * **basic:** 完善 badge 组件实现、示例与文档 ([fde1253](https://github.com/UiloOrg/kit-badge/commit/fde125309a1bb03fba60682a5c82312d933534e0))
 * **config:** 接入 componentsDefault 全局默认配置 ([b24d613](https://github.com/UiloOrg/kit-badge/commit/b24d613a8d535c027abb3f2f0a5624682182f8d1))
+* 接入 conventional-changelog 双语更新日志 ([cada36a](https://github.com/UiloOrg/kit-badge/commit/cada36acb1d33925a5d5a88cfc2cc1e66d8c09d3))
 * 独立 badge 组件仓 ([cc86c8a](https://github.com/UiloOrg/kit-badge/commit/cc86c8acfcd8fffa8c6ed6f6abfbd245a835674e))
 
 ### 缺陷修复
